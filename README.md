@@ -1,6 +1,8 @@
 # 📦 VoidSmartBot Core V1.1
 
-> A professionally engineered 4-layer PCB for mobile robotics and embedded systems.
+> A 4-layer control PCB for mobile robotics and embedded systems, designed in KiCad.
+
+**Status:** designed, with a full fabrication package (KiCad project, Gerber and drill files, BOM). Not yet manufactured; the board images below are CAD renders.
 
 ---
 
